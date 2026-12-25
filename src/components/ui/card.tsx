@@ -10,10 +10,6 @@ function Card({ className, ...props }: React.ComponentProps<"div">) {
         "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
         "bg-gradient-to-br from-card via-card to-card/95",
         "border-border/50 shadow-lg shadow-black/5 dark:shadow-black/20",
-        "transition-all duration-300 ease-out",
-        "hover:shadow-xl hover:shadow-black/10 dark:hover:shadow-black/30",
-        "hover:border-border/70 hover:-translate-y-1",
-        "backdrop-blur-sm",
         className
       )}
       {...props}

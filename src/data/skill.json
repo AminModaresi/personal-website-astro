@@ -6,7 +6,7 @@
       "cdn" : true
     },
     {
-      "name": "Next.js",
+      "name": "Next.js", "darkIcon": true,
       "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg",
       "cdn" : true
     },
@@ -16,7 +16,7 @@
       "cdn" : true
     },
     {
-      "name": "Astro",
+      "name": "Astro", "darkIcon": true,
       "icon": "astro.png",
       "cdn" : false
     }
@@ -28,7 +28,7 @@
       "cdn" : true
     },
     {
-      "name": "SASS",
+      "name": "Sass",
       "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg",
       "cdn" : true
     },
@@ -43,15 +43,16 @@
       "cdn" : true
     },
     {
-      "name": "tailwind",
+      "name": "Tailwind CSS",
       "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
       "cdn" : true
-    }
+    },
+    { "name": "shadcn/ui", "icon": "shadcn-ui.png", "cdn" : false }
   ],
-  "StateManagement": [
+  "State": [
     { "name": "Zustand", "icon": "zustand.svg" , "cdn" : false },
     {
-      "name": "redux",
+      "name": "Redux",
       "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg",
       "cdn" : true
     }
@@ -63,7 +64,7 @@
       "cdn" : true
     },
     {
-      "name": "Typescript",
+      "name": "TypeScript",
       "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
       "cdn" : true
     },
@@ -82,9 +83,18 @@
     { "name": "Webflow", "icon": "webflow-icon.png" , "cdn" : false},
     { "name": "n8n", "icon": "n8n.svg" , "cdn" : false},
     { "name": "Docker", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" , "cdn" : true},
-    { "name": "Linux", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg  " , "cdn" : true},
-    { "name": "TMux", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tmux/tmux-original.svg" , "cdn" : true},
-    { "name": "Supabase", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" , "cdn" : true}
+    { "name": "Linux", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" , "cdn" : true},
+    { "name": "tmux", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tmux/tmux-original.svg" , "cdn" : true},
+    { "name": "Supabase", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" , "cdn" : true},
+    { "name": "Axios", "darkIcon": true, "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/axios/axios-plain.svg" , "cdn" : true},
+    { "name": "SWR" },
+    { "name": "Recharts" },
+    { "name": "Cursor", "darkIcon": true, "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cursor/cursor-original.svg" , "cdn" : true},
+    { "name": "Claude", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" , "cdn" : true}
   ],
-  "Backend": [{ "name": "RESTful API's", "icon": "restfullapi.png", "cdn" : false }]
+  "Backend": [
+    { "name": "RESTful APIs", "icon": "restfullapi.png", "cdn" : false },
+    { "name": "NestJS", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg", "cdn" : true },
+    { "name": "PostgreSQL", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg", "cdn" : true }
+  ]
 }

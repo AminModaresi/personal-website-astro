@@ -1,0 +1,36 @@
+---
+import { Icon } from "astro-icon/components";
+import TitleHeader from "../../common/TitleHeader";
+import BorderContainer from "@/components/common/BorderContainer";
+import data from "@/data/hiro.json";
+
+const links = [
+  { icon: "mdi:telegram", label: "Telegram", href: data.socials.telegram },
+  { icon: "mdi:linkedin", label: "LinkedIn", href: data.socials.linkedin },
+  { icon: "mdi:github", label: "GitHub", href: data.socials.github },
+];
+---
+
+<BorderContainer id="contact" className="border-t border-b-0 pb-20">
+  <TitleHeader title="Contact Me" />
+  <p class="text-base md:text-[18px]">
+    Write to me about a project, a job, or one of the products above.
+  </p>
+  <ul class="mt-6 flex flex-wrap gap-3">
+    {
+      links.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center gap-2.5 rounded-lg border bg-card px-4 py-2.5 hover:bg-accent"
+          >
+            <Icon name={item.icon} width="22px" height="22px" />
+            {item.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</BorderContainer>

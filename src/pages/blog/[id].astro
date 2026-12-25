@@ -12,10 +12,12 @@ export async function getStaticPaths() {
 }
 
 const { blog } = Astro.props;
+// Some posts repeat their title as the first line of the body.
+const body = blog.content.replace(/^\s*# .*\n+/, "");
 ---
 
 <Main content={{ title: `${blog.title} - Amin Modaresi` }}>
-  <article class="p-4 max-w-3xl mx-auto">
+  <article class="px-4 pb-16 pt-12 max-w-3xl mx-auto">
     <header class="mb-8">
       <h1 class="text-4xl font-bold mb-4">{blog.title}</h1>
       <div class="flex gap-4 text-gray-500 mb-4">
@@ -28,7 +30,9 @@ const { blog } = Astro.props;
     </header>
 
     <!-- Render Markdown with React -->
-    <MarkdownRenderer client:load content={blog.content} />
+    <div class="post">
+      <MarkdownRenderer content={body} />
+    </div>
 
     <div class="mt-8">
       <a href="/blog" class="text-blue-500 hover:underline">← Back to Blog</a>

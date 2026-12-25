@@ -1,63 +1,79 @@
 {
-    "experience": [
-      {
-        "title": "Software Engineer",
-        "company": "Solenery",
-        "location": "Toronto, Canada",
-        "duration": "2025 – present",
-        "responsibilities": [
-          "Developed Partner Dashboard for the company using Next.js and Tailwind CSS, shadcn/ui, improving UI consistency across platforms."
-        ]
-      },
-      {
-        "title": "CEO & Co-founder",
-        "company": "Bin Menu",
-        "location": "Mashhad, Iran",
-        "duration": "2025 – present",
-        "responsibilities": [
-          "Developed and maintained the company's website using Next.js and Tailwind CSS, shadcn/ui , supabase"
-        ]
-      },
-      {
-        "title": "CEO & Co-founder",
-        "company": "Bin Link",
-        "location": "Mashhad, Iran",
-        "duration": "2025 – present",
-        "responsibilities": [
-        ]
-      },
-      {
-        "title": "Front-end Developer",
-        "company": "MagicalAPI",
-        "location": "Muscat, Oman",
-        "duration": "May 2023 – Dec 2024",
-        "responsibilities": [
-          "Developed and optimized the Panel and Playground applications using React and Material-UI, improving user interactivity and ensuring a consistent, responsive design across devices.",
-          "Designed and deployed a custom Chrome extension using JavaScript, automating repetitive client tasks and increasing efficiency by 30%.",
-          "Created a fully responsive landing page using Webflow, increasing website traffic by 40% and boosting user engagement through an intuitive UI/UX design."
-        ]
-      },
-      {
-        "title": "Front-end Developer",
-        "company": "Dashport",
-        "location": "Mashhad, Iran",
-        "duration": "June 2022 – May 2023",
-        "responsibilities": [
-          "Developed a scalable and feature-rich CRM panel using React, streamlining customer management processes and enhancing data accessibility.",
-          "Designed and deployed a high-performance landing page using Next.js, improving load speed by 50% and increasing user retention."
-        ]
-      },
-      {
-        "title": "Front-end Developer",
-        "company": "Paykan",
-        "location": "Mashhad, Iran",
-        "duration": "2021 – 2022",
-        "responsibilities": [
-          "Developed and maintained front-end components using React and Tailwind CSS, improving UI consistency across platforms.",
-          "Collaborated with backend developers to integrate RESTful APIs, enhancing application performance and reliability.",
-          "Optimized website performance by implementing lazy loading and efficient state management, reducing page load time by 35%."
-        ]
-      }
-    ]
-  }
-  
+  "experience": [
+    {
+      "title": "Co-founder",
+      "company": "Peykanai",
+      "link": "https://peykanai.ir",
+      "description": "One API key for GPT, Claude, Gemini and hundreds of other models. It works with the OpenAI SDK, and customers pay in Toman.",
+      "responsibilities": []
+    },
+    {
+      "title": "Co-founder",
+      "company": "Poursina Med",
+      "link": "https://poursinamed.ir/",
+      "location": "Mashhad, Iran",
+      "description": "Online software for doctors and clinics. It keeps patient records in one place and lets doctors refer patients to each other, on the web or a phone.",
+      "responsibilities": []
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Solenery",
+      "link": "https://solenery.com/",
+      "location": "Toronto, Canada",
+      "duration": "Sep 2025 – Nov 2026",
+      "responsibilities": [
+        "Worked on the company's platform in Next.js, both front end and back end.",
+        "Wrote the API with Next.js Route Handlers.",
+        "Used Supabase for the database."
+      ]
+    },
+    {
+      "title": "Webflow Developer",
+      "company": "Zebracat",
+      "link": "https://www.zebracat.ai/",
+      "location": "Berlin, Germany",
+      "duration": "Mar 2025 – Jun 2025",
+      "responsibilities": [
+        "Built marketing and landing pages in Webflow from Figma designs.",
+        "Added animations, CMS collections and custom code.",
+        "Handled SEO, schema markup and page speed.",
+        "Connected analytics, forms and other third-party tools."
+      ]
+    },
+    {
+      "title": "Front-end Developer",
+      "company": "MagicalAPI",
+      "link": "https://magicalapi.com/",
+      "location": "Muscat, Oman",
+      "duration": "May 2023 – Dec 2024",
+      "responsibilities": [
+        "Built the Panel and Playground apps in React and Material-UI.",
+        "Wrote a Chrome extension in plain JavaScript.",
+        "Designed and built the landing page in Webflow."
+      ]
+    },
+    {
+      "title": "Front-end Developer",
+      "company": "Dashport",
+      "link": "https://dashport.ir/",
+      "location": "Mashhad, Iran",
+      "duration": "Jun 2022 – May 2023",
+      "responsibilities": [
+        "Built the CRM panel in React.",
+        "Made the charts and reports with ECharts and Recharts.",
+        "Built the landing page in Next.js."
+      ]
+    },
+    {
+      "title": "Front-end Developer",
+      "company": "Paykan",
+      "location": "Mashhad, Iran",
+      "duration": "Jun 2022 – Sep 2022",
+      "responsibilities": [
+        "Built a money-transfer panel with Ant Design.",
+        "Used Pasargad Bank's APIs to issue invoices and settle payments.",
+        "Designed and built the landing page in Next.js."
+      ]
+    }
+  ]
+}
